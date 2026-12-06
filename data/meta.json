@@ -1,39 +1,39 @@
 {
   "source": "https://www.theodorerooseveltcenter.org/wp-json/wp/v2",
-  "harvested": "2026-11-29T08:42:46.452Z",
-  "durationSeconds": 1971,
+  "harvested": "2026-12-06T08:44:05.511Z",
+  "durationSeconds": 2085,
   "taxonomies": [
     {
       "taxonomy": "dl_creator",
       "label": "Creator",
       "file": "creators.json",
-      "total": 19988,
-      "bytes": 3186233,
+      "total": 20135,
+      "bytes": 3213510,
       "topTerm": {
         "name": "Roosevelt, Theodore, 1858-1919",
-        "count": 60048
+        "count": 60164
       }
     },
     {
       "taxonomy": "dl_recipient",
       "label": "Recipient",
       "file": "recipients.json",
-      "total": 36703,
-      "bytes": 4754959,
+      "total": 36775,
+      "bytes": 4763451,
       "topTerm": {
         "name": "Roosevelt, Theodore, 1858-1919",
-        "count": 32002
+        "count": 32215
       }
     },
     {
       "taxonomy": "dl_subject",
       "label": "Subject",
       "file": "subjects.json",
-      "total": 40447,
-      "bytes": 5110543,
+      "total": 40453,
+      "bytes": 5111261,
       "topTerm": {
         "name": "Roosevelt, Theodore, 1858-1919",
-        "count": 18767
+        "count": 18773
       }
     },
     {
@@ -44,7 +44,7 @@
       "bytes": 6175,
       "topTerm": {
         "name": "Library of Congress Manuscript Division",
-        "count": 123675
+        "count": 124038
       }
     },
     {
@@ -55,7 +55,7 @@
       "bytes": 6785,
       "topTerm": {
         "name": "Letter",
-        "count": 112255
+        "count": 112591
       }
     },
     {
@@ -66,15 +66,15 @@
       "bytes": 388,
       "topTerm": {
         "name": "Typed",
-        "count": 102495
+        "count": 102732
       }
     },
     {
       "taxonomy": "dl_publication",
       "label": "Publication",
       "file": "publications.json",
-      "total": 2163,
-      "bytes": 248098,
+      "total": 2167,
+      "bytes": 248478,
       "topTerm": {
         "name": "Theodore Roosevelt Association Journal",
         "count": 1750
